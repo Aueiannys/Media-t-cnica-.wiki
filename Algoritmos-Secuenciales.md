@@ -1,1 +1,0 @@
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fconcepto.de%2Falgoritmo-en-informatica%2F&psig=AOvVaw2D6uUn77fOWmtccdetui5r&ust=1712411979648000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJiw_fKdq4UDFQAAAAAdAAAAABAS

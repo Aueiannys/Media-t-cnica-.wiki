@@ -5,4 +5,5 @@ Es aquella en la que una acción (instrucción) sigue a la otra en el orden en e
 
 Ejercicios: Suma de dos números 
 
-![image](https://github.com/Aueiannys/Media-t-cnica-/assets/104224155/95b1a196-2993-497b-83c3-b2ed95caae34)
+![image](https://github.com/Aueiannys/Media-t-cnica-/assets/104224155/a69c7a4a-2697-4b99-b8a3-de2be3d57b90)
+
